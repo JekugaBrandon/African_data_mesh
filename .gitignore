@@ -3,3 +3,5 @@ venv/
 __pycache__/
 airflow.db
 logs/
+airflow_home/
+airflow_home/ echo airflow.cfg
